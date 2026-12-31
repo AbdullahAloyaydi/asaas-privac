@@ -88,13 +88,13 @@ a:hover { color: #1A6B40; }
   <ul>
     <li>لا يتطلب اساس حساباً أو تسجيلاً، ولا يطلب الاسم أو البريد الإلكتروني أو رقم الهاتف.</li>
     <li>جميع بيانات المشاريع والتقديرات والإعدادات مخزنة محلياً على جهازك فقط.</li>
-    <li>قد يعالج مزودو الاشتراك والأسعار الموضحون أدناه بيانات اشتراك أو بيانات تقنية محدودة لتشغيل خدماتهم.</li>
+    <li>قد يعالج مزودو الخدمات المذكورون أدناه بيانات الاشتراك وبيانات تقنية محدودة، وعلى أجهزة iOS معلومات عن الإعلان الذي أدى إلى تنزيل التطبيق.</li>
   </ul>
 
   <h2>2. بيانات الاشتراك</h2>
   <ul>
     <li>إذا اشتركت في اساس بريميوم، تتم معالجة الدفع عبر أبل (متجر التطبيقات) أو جوجل (جوجل بلاي) من خلال منصة RevenueCat.</li>
-    <li>تعمل RevenueCat كمنصة إدارة الاشتراكات، وتعالج حالة الاشتراك وسجل المشتريات لأغراض إدارة الاشتراك وتوفير تحليلات اشتراك مجمعة. لا تُستخدم هذه المعالجة للإعلانات أو للتتبع عبر التطبيقات. لمزيد من التفاصيل: <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy</a>.</li>
+    <li>تعالج RevenueCat حالة الاشتراك وسجل المشتريات لإدارة الاشتراك وتوفير تحليلات اشتراك مجمعة. للمزيد راجع <a href="https://www.revenuecat.com/privacy">سياسة خصوصية RevenueCat</a>.</li>
     <li>ليس لدينا وصول لتفاصيل الدفع أو معلومات بطاقة الائتمان.</li>
     <li>يستخدم التطبيق حالة الاشتراك الناتجة (نشط/منتهي) فقط لتوفير مميزات بريميوم.</li>
   </ul>
@@ -115,11 +115,11 @@ a:hover { color: #1A6B40; }
 
   <h2>5. التحليلات</h2>
   <ul>
-    <li>لا يستخدم اساس تحليلات إعلانية، ولا يبني ملفاً عن سلوكك، ولا يتتبعك عبر التطبيقات أو المواقع.</li>
-    <li>تعالج RevenueCat سجل المشتريات لإدارة الاشتراك وتوفير تحليلات اشتراك مجمعة.</li>
+    <li>لا ينشئ اساس ملفاً عن سلوكك ولا يتتبعك عبر التطبيقات أو المواقع.</li>
+    <li>ابتداءً من الإصدار <bdi dir="ltr">2.3.2</bdi> على نظام iOS فقط، يرسل اساس رمز إسناد من خدمة AdServices إلى RevenueCat لقياس أداء إعلانات Apple Ads. تستعلم RevenueCat من آبل بهذا الرمز لمعرفة ما إذا كان الإعلان قد أدّى إلى التنزيل. وعند توفر اسم الحملة والكلمة المفتاحية المطابقة للإعلان، تربطهما RevenueCat بالتنزيل وأي اشتراك لاحق. لا نستخدم بيانات مشاريعك أو معرّف الإعلانات (IDFA) في هذا القياس.</li>
     <li>عند عرض الباقات في شاشة الاشتراك، يرسل التطبيق إلى RevenueCat تسجيلاً بأن الشاشة شوهدت. نستخدمه بشكل مجمّع فقط لمعرفة نسبة من يشترك بعد مشاهدتها، ولا يتضمن بيانات المشاريع أو القياسات أو ما تدخله في التطبيق.</li>
     <li>لا نتتبع موقعك أو عادات التصفح.</li>
-    <li>لا تُستخدم أي شبكات إعلانية أو معرّفات إعلانية.</li>
+    <li>لا نشارك معلوماتك مع وسطاء البيانات.</li>
   </ul>
 
   <h2>6. أذونات الجهاز</h2>
@@ -140,15 +140,15 @@ a:hover { color: #1A6B40; }
   <h2>8. مشاركة البيانات</h2>
   <ul>
     <li>لا نبيع بيانات المشاريع ولا نستخدمها للإعلانات.</li>
-    <li>تعالج متاجر أبل/جوجل بلاي وRevenueCat بيانات الاشتراك، وقد يتصل التطبيق بـSupabase لقراءة أسعار السوق عند تهيئته.</li>
+    <li>يعالج متجر أبل أو جوجل بلاي ومنصة RevenueCat بيانات الاشتراك. وتساعدنا أبل وRevenueCat في قياس أداء الإعلانات على iOS. يقرأ اساس أسعار السوق من خدمة Supabase عند تهيئتها فقط.</li>
     <li>يمكن لقسم «اكتشف» فتح مواقع خارجية تختارها داخل متصفح مدمج. قد تستقبل تلك المواقع بيانات تقنية وتستخدم ملفات تعريف الارتباط وفق سياساتها الخاصة.</li>
   </ul>
 
   <h2>9. خدمات الطرف الثالث</h2>
   <ul>
-    <li>متجر تطبيقات أبل — لتوزيع iOS والمدفوعات</li>
+    <li>متجر تطبيقات أبل وخدمة AdServices — لتوزيع التطبيق على iOS ومعالجة المدفوعات وقياس أداء الإعلانات</li>
     <li>جوجل بلاي — لتوزيع أندرويد والمدفوعات</li>
-    <li>RevenueCat — لإدارة الاشتراكات وتحليلات الاشتراك المجمعة</li>
+    <li>RevenueCat — لإدارة الاشتراكات وتحليلها وقياس أداء إعلانات Apple Ads على iOS</li>
     <li>Supabase — خدمة اختيارية عند تهيئتها لجلب أسعار السوق للقراءة فقط</li>
     <li>مواقع «اكتشف» الخارجية، ومنها Google وPinterest وYouTube وHouzz وIKEA وInstagram — للمحتوى الذي يختار المستخدم فتحه. لا يتحكم اساس في محتواها أو ممارساتها، وقد تستقبل عنوان IP ومعلومات الجهاز أو المتصفح والصفحة المطلوبة وتستخدم الكوكيز وفق سياساتها.</li>
   </ul>
@@ -170,14 +170,14 @@ a:hover { color: #1A6B40; }
   <ul>
     <li>يمكنك حذف بيانات المشاريع في أي وقت بحذف التطبيق. قد يبقى مؤشر أهلية التجربة غير المرتبط بالمشاريع في التخزين الآمن لمنع تكرار التجربة.</li>
     <li>يمكنك تصدير مشاريعك كتقارير PDF قبل الحذف.</li>
-    <li>لا يحتفظ اساس بنسخة خادمية من بيانات مشاريعك. لطلبات البيانات التي يحتفظ بها RevenueCat أو Supabase المهيأ، راجع سياسات المزودين أو تواصل معنا.</li>
+    <li>لا يحتفظ اساس بنسخة خادمية من بيانات مشاريعك. تحتفظ RevenueCat ببيانات الاشتراك ونتائج قياس الإعلانات وفق سياسة الخصوصية الخاصة بها. لطلبات البيانات لدى RevenueCat أو خدمة Supabase المهيأة، راجع سياسات المزودين أو تواصل معنا.</li>
   </ul>
 
   <h2>13. التغييرات على هذه السياسة</h2>
   <p>قد نحدّث سياسة الخصوصية من وقت لآخر. أي تغييرات ستنعكس مع تاريخ محدّث. استمرارك في استخدام التطبيق بعد التغييرات يعني قبولك للسياسة المعدّلة.</p>
 
   <h2>14. نظام حماية البيانات الشخصية السعودي</h2>
-  <p>صُمم اساس بمبدأ الخصوصية افتراضياً. تتم معالجة تقديرات المشاريع وملاحظاتها وصورها محلياً على جهازك، وقد يعالج RevenueCat وSupabase عند تهيئته بيانات محدودة وفق ما ورد أعلاه وسياساتهما.</p>
+  <p>صُمم اساس بمبدأ الخصوصية افتراضياً. تتم معالجة تقديرات المشاريع وملاحظاتها وصورها محلياً على جهازك، وقد تعالج أبل وRevenueCat وخدمة Supabase عند تهيئتها بيانات محدودة وفق ما ورد أعلاه وسياسات كل منها.</p>
 
   <section id="en" class="english-summary" lang="en" dir="ltr">
     <p><a href="#ar" lang="ar">العربية</a></p>
@@ -196,8 +196,9 @@ a:hover { color: #1A6B40; }
     <ul>
       <li>Apple App Store or Google Play processes payments through RevenueCat. RevenueCat processes subscription status and purchase history for subscription management and aggregated subscription analytics.</li>
       <li>When the subscription screen shows its plans, the App sends RevenueCat a record that the screen was viewed. We use it only in aggregate, to understand how many viewers subscribe. It contains no project data, measurements, or information you enter.</li>
-      <li>Asaas does not use advertising analytics or advertising identifiers, does not build profiles of your behavior, and does not track you across apps or websites.</li>
-      <li>See <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy</a> for its retention and data-rights practices.</li>
+      <li>Starting with version 2.3.2 on iOS only, Asaas sends an AdServices attribution token to RevenueCat to measure Apple Ads performance. RevenueCat uses the token to ask Apple whether an ad led to the download. When available, RevenueCat links the campaign and matched keyword to the download and any subsequent subscription. This measurement uses neither project data nor the advertising identifier (IDFA).</li>
+      <li>Asaas does not build a profile of your behavior or track you across apps or websites.</li>
+      <li>See <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy</a> for details on how long RevenueCat keeps subscription and ad attribution data and how to exercise your rights.</li>
     </ul>
 
     <h2>Optional market-price service</h2>
@@ -224,7 +225,7 @@ a:hover { color: #1A6B40; }
     <p>🐦 تويتر: <a href="https://x.com/AsaascApp">@AsaascApp</a></p>
   </div>
 
-  <p class="last-updated">آخر تحديث · Last updated <time dir="ltr" datetime="2026-12-30">2026-12-30</time></p>
+  <p class="last-updated">آخر تحديث · Last updated <time dir="ltr" datetime="2026-12-31">2026-12-31</time></p>
 </div>
 </body>
 </html>
